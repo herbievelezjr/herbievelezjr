@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--11--30-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--01-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-11-30
+### 🏙️ This morning on the Mythara News — 2026-12-01
 
-**Our lead story:** [Migratory Plight of These Deer Is Spurred by Climate Change](https://mytharalabsllc.github.io/Mythara-Blog/2026/11/30/24fe895b86f3.html)
+**Our lead story:** [Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/01/870742b154de.html)
 
 **Also ahead:**
 
-▪ [State of Texas: Congresswoman sees path for immigration reform after power shift](https://mytharalabsllc.github.io/Mythara-Blog/2026/11/30/13e1f306ff86.html)
-▪ [Deshaun Watson exits on cart with 'significant' knee injury as Las Vegas Raiders stun Cleveland Browns](https://mytharalabsllc.github.io/Mythara-Blog/2026/11/30/040bb6775717.html)
-▪ [Kelly Clarkson says a store snubbed her. The shop says the item she wanted wasn’t for sale.](https://mytharalabsllc.github.io/Mythara-Blog/2026/11/30/3bd5f7bdd856.html)
-▪ [Things to do in Denver this weekend, Oct. 9-11](https://mytharalabsllc.github.io/Mythara-Blog/2026/11/30/6555141e781c.html)
-▪ [Who is Raphael Glucksmann, winner of the French left presidential primary?](https://mytharalabsllc.github.io/Mythara-Blog/2026/11/30/a918c2320857.html)
+▪ [Some Cybersecurity Firms Are Turning Away Hack Victims as AI Attacks Surge](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/01/f50d74eaf482.html)
+▪ [Deion Sanders to Return to Colorado Next Year Despite 'Awful' 5-7 Season](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/01/d9950df3dcff.html)
+▪ [Haloti Ngata, Super Bowl champion for the Ravens, dies at 42](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/01/e4aa3b451919.html)
+▪ [Driver pleads guilty to killing former Calgary Flames player Gaudreau and his brother in a crash](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/01/9af20ff2306f.html)
+▪ [Majority of listings in Tricare provider directories are inaccurate, watchdog finds](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/01/aa4e9770f375.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/11/30/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/01/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
