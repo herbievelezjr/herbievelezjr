@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--03-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--04-blue)
 
 ---
 
@@ -18,16 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-03
+### 🏙️ This morning on the Mythara News — 2026-12-04
 
-**Our lead story:** [South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/03/98db3fe901dd.html)
+**Our lead story:** [Creotech Quantum and Merqury Cybersecurity Sign MoU to Integrate QKD Hardware with Multi-Vendor Key Management](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/04/f3e0180ced1f.html)
 
 **Also ahead:**
 
-▪ [Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/03/93d5f0e3a9af.html)
-▪ [US Army delays resumption of helicopter flights near National Airport](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/03/d0ef9766ccfe.html)
+▪ [Exiled opposition leader Edmundo González returns to Venezuela](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/04/1df5f42a9caf.html)
+▪ [Calling all veterans: Input needed for new outpatient clinic](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/04/03a85e317519.html)
+▪ [US Muslim groups report bomb threat against mosques in North Carolina](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/04/6422a3a029b3.html)
+▪ [Caudle introduces new deterrence initiative aimed at influencing adversaries](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/04/52f51ce81ba9.html)
+▪ [US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/04/92dbabe3c2dc.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/03/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/04/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
