@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--06-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--07-blue)
 
 ---
 
@@ -18,15 +18,17 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-06
+### 🏙️ This morning on the Mythara News — 2026-12-07
 
-**Our lead story:** [Erika Kirk reveals plans for new Turning Point USA center in Phoenix](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/06/65614551293a.html)
+**Our lead story:** [Gambian president wins third term in tight election](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/87b202e17f24.html)
 
 **Also ahead:**
 
-▪ [‘SNL’ host Amanda Seyfried channels ‘Mean Girls’ to roast Elizabeth Holmes during monologue](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/06/3601e341f96a.html)
+▪ [Automotive industry sees embodied AI as growth opportunity](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/d26939b119a7.html)
+▪ [Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/7bb22df987c9.html)
+▪ [How Jontay Porter came to terms with his NBA ban](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/de530f2ab5a1.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/06/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
