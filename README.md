@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--07-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--08-blue)
 
 ---
 
@@ -18,17 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-07
+### 🏙️ This morning on the Mythara News — 2026-12-08
 
-**Our lead story:** [Gambian president wins third term in tight election](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/87b202e17f24.html)
+**Our lead story:** [Belgian murderer swaps clothes with daughter to escape prison](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/08/14168221d965.html)
 
 **Also ahead:**
 
-▪ [Automotive industry sees embodied AI as growth opportunity](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/d26939b119a7.html)
-▪ [Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/7bb22df987c9.html)
-▪ [How Jontay Porter came to terms with his NBA ban](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/de530f2ab5a1.html)
+▪ [One of last WW2 Navajo Code Talkers dies](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/08/44b925a16f4c.html)
+▪ [Dallas Cowboys melt down with costly errors in Seattle primetime loss that effectively ends their season](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/08/615d645adf6b.html)
+▪ [DC National Guard decks the halls, delivers over 7,000 donated gifts to children’s hospital](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/08/3aa8d4439e39.html)
+▪ [Former Navy SEAL seeks to continue lawsuit over malaria drug Lariam, claiming it caused permanent damage](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/08/758275234236.html)
+▪ [Jeremiah Smith leads Heisman Trophy finalists alongside 3 quarterbacks for 2026 award](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/08/9dc565237e46.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/07/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/08/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
