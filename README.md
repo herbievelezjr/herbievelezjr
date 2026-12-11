@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--10-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--11-blue)
 
 ---
 
@@ -18,17 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-10
+### 🏙️ This morning on the Mythara News — 2026-12-11
 
-**Our lead story:** [Kodak Brings Back Microfilm As AI Scrambles Cybersecurity](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/10/2398c08dcf95.html)
+**Our lead story:** [Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/11/5d7821094d92.html)
 
 **Also ahead:**
 
-▪ [Josh Hawley Calls for Nationwide One-Year Moratorium on Data Centers](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/10/d7ef471fb20e.html)
-▪ [Colombian president says his helicopter was targeted in fatal drone attack](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/10/7c4676ab886c.html)
-▪ [US Navy to eliminate ‘most’ post-shakedown availability for Virginia-class subs](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/10/120245e1a721.html)
+▪ [Anthony Albanese reassures Australians after high profile cyber attacks](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/11/d8415ee6eb4c.html)
+▪ [Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/11/a726098041e5.html)
+▪ [Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/11/7e019942201b.html)
+▪ [Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/11/dc0f92075473.html)
+▪ [Vikings survive sloppy Thursday night game against New England Patriots with a one-point victory](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/11/e773ac0cbdf3.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/10/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/11/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
