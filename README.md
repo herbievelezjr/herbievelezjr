@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--17-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--18-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-17
+### 🏙️ This morning on the Mythara News — 2026-12-18
 
-**Our lead story:** [Archbishop of US military condemns Pentagon plans to livestream execution](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/17/5c8f562d4058.html)
+**Our lead story:** [Massachusetts High Court Rejects Presumed Harm in Trade Secret Injunction Cases](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/18/a751a56a7bef.html)
 
 **Also ahead:**
 
-▪ [Jane Doe in Cornell lawsuit to remain anonymous as judge warns against threats](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/17/de5c377ec092.html)
-▪ [Mecklenburg County health officials hope federal kratom ban helps curb overdose calls](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/17/2ae9b8ab5ee6.html)
-▪ [\"Ecocide\": Colombia's New Right-Wing Gov't Ends Amazon Protections, Rejects Fossil Fuel Phaseout](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/17/ae7f2ba47caf.html)
-▪ [Kansas City s immigration court quadrupling in size as part of new federal hub](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/17/3ae7b4815f03.html)
-▪ [Senate committee recommends changing Liberals' data access bill following cybersecurity concerns](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/17/9ab3a95c09ad.html)
+▪ [SCOTUS weighs local governments’ climate change lawsuits against oil, gas companies](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/18/dca49d6c2b54.html)
+▪ [India And US Push Ahead With Trade Agreement Negotiations Despite Tariff Disputes, Officials Hold Fresh Discussions I...](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/18/4bbd03d63ba6.html)
+▪ [New York’s Proposed Privacy Amendment Could Fill Constitutional Gap](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/18/a622914c09b1.html)
+▪ [Inside the algorithms: How artificial intelligence is enhancing traditional pathology practice](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/18/887b42d6f0ed.html)
+▪ [Cybersecurity experts warn shoppers about AI-powered scams ahead of Black Friday](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/18/0d3e3ae3e932.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/17/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/18/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
