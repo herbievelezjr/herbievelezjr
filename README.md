@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--19-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--20-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-19
+### 🏙️ This morning on the Mythara News — 2026-12-20
 
-**Our lead story:** [Health officials issue urgent warning after four Utah deaths tied to herbal supplements](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/19/ff93638cdc14.html)
+**Our lead story:** [Congress announces deal to require aircraft tracking systems after deadly DCA crash](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/622d9995cce4.html)
 
 **Also ahead:**
 
-▪ [A socialist mayor in D.C. and fast-track to a new congressional map in Maryland on Tuesday's ballot](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/19/a94ff4ba1e30.html)
-▪ [Argentina Senate Approves Bill to Suspend Primaries in Boost for Milei](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/19/a8c052baffa5.html)
-▪ [Morocco explores cooperation with Oracle on cloud computing and artificial intelligence](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/19/9a41422ac6b7.html)
-▪ [Florida art dealer gets nearly 4 years in prison for scheme to sell fake Andy Warhol artworks](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/19/6ca49d8d95ba.html)
-▪ [SEC threatens the nuclear option as LSU’s rebellion puts conference future at risk, RJ Luis plans to sue](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/19/d3cae72366ff.html)
+▪ [‘Skinny deals’ are the path forward for the US–Mexico economic relationship](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/883757cf0383.html)
+▪ [UC Santa Barbara taking a ‘base camp’ approach to artificial intelligence](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/be5d0f2f8bef.html)
+▪ [Principal Financial Group Faces Multiday 401(k) Outage; Advisors Offer Cybersecurity Guidance](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/4f973260e021.html)
+▪ [University of Maryland Suspends Tennis Club After Members Created Program with KKK Imagery](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/57e8ea87372f.html)
+▪ [Some parents disagree with Boulder Valley School District's roadmap on artificial intelligence](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/ac4509da892e.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/19/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
