@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--20-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--21-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-20
+### 🏙️ This morning on the Mythara News — 2026-12-21
 
-**Our lead story:** [Congress announces deal to require aircraft tracking systems after deadly DCA crash](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/622d9995cce4.html)
+**Our lead story:** [Kroger to lay off 3,000 corporate employees over 3 years as it leans into artificial intelligence](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/21/c1e2405b61bc.html)
 
 **Also ahead:**
 
-▪ [‘Skinny deals’ are the path forward for the US–Mexico economic relationship](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/883757cf0383.html)
-▪ [UC Santa Barbara taking a ‘base camp’ approach to artificial intelligence](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/be5d0f2f8bef.html)
-▪ [Principal Financial Group Faces Multiday 401(k) Outage; Advisors Offer Cybersecurity Guidance](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/4f973260e021.html)
-▪ [University of Maryland Suspends Tennis Club After Members Created Program with KKK Imagery](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/57e8ea87372f.html)
-▪ [Some parents disagree with Boulder Valley School District's roadmap on artificial intelligence](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/ac4509da892e.html)
+▪ [US Embassy Warns of Mass Casualty Threat at Moscow Museum](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/21/3e0046b0c14e.html)
+▪ [Neither artificial intelligence nor digital effects: this is how Apple Music created its new and controversial icon](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/21/12b7d6538e20.html)
+▪ [The Virginia Senate receives new research on artificial intelligence](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/21/fb9f17f42e85.html)
+▪ [Microsoft exits Nscale's UK site weeks before $35B IPO push](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/21/b22e7b95d91b.html)
+▪ [Dartmouth provost resigns following accusations he used artificial intelligence for writing](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/21/ee48b069c397.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/20/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/21/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
