@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--22-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--23-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-22
+### 🏙️ This morning on the Mythara News — 2026-12-23
 
-**Our lead story:** [Meta says US users can now video chat with their Muse AI avatar](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/22/f9dde4a0fc00.html)
+**Our lead story:** [Brown County health officials urge men to seek care during Men’s Health Awareness Month](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/87bea82056d8.html)
 
 **Also ahead:**
 
-▪ [US-India trade deal nearing completion: Jaishankar](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/22/d002cfc28309.html)
-▪ [Popular military air show permanently pulled from RAF Fairford after suspected terror threat](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/22/2e08808b54cf.html)
-▪ [Flexibility and artificial intelligence will shape events in Latin America in 2027](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/22/47191af14d25.html)
-▪ [Pentagon Official Puts $45 Billion Price Tag on Munitions Gap](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/22/ec15456dcc98.html)
-▪ [Meloni Ally Wins Italy Parliament Seat, Beats Far-Right Upstart](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/22/d14fe789b143.html)
+▪ [Ex-spy chief is arrested in Germany on suspicion of trading state secrets and treason](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/976e9e55dd5d.html)
+▪ [Serbian shot dead after attacking officer outside Israeli embassy, minister says](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/9b94b245a5d8.html)
+▪ [Honeywell Aerospace’s counter-drone software unites data from multiple sensors into one](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/85e0e2a28523.html)
+▪ [How to Take Control After a Financial Crisis | Money Minute](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/b1f269f3155e.html)
+▪ [PM Sanchez admits 'mistakes' in key debate ahead of Spain's election](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/b17f32ea8971.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/22/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
