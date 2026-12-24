@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--23-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--24-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-23
+### 🏙️ This morning on the Mythara News — 2026-12-24
 
-**Our lead story:** [Brown County health officials urge men to seek care during Men’s Health Awareness Month](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/87bea82056d8.html)
+**Our lead story:** [Greer Says US Will Respect Tariff Caps in Deals During Capacity Probe](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/24/15a70b58a5d3.html)
 
 **Also ahead:**
 
-▪ [Ex-spy chief is arrested in Germany on suspicion of trading state secrets and treason](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/976e9e55dd5d.html)
-▪ [Serbian shot dead after attacking officer outside Israeli embassy, minister says](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/9b94b245a5d8.html)
-▪ [Honeywell Aerospace’s counter-drone software unites data from multiple sensors into one](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/85e0e2a28523.html)
-▪ [How to Take Control After a Financial Crisis | Money Minute](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/b1f269f3155e.html)
-▪ [PM Sanchez admits 'mistakes' in key debate ahead of Spain's election](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/b17f32ea8971.html)
+▪ [Hegseth Directs Military Pay System Modernization Prioritizing Warfighters](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/24/2e7055b6d843.html)
+▪ [US-China $30 Billion Trade Deal Explained: Check Full List of Goods which have Received Tariff Relief](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/24/7e57b4e87a72.html)
+▪ [Margaret Hamilton, whose software helped land Apollo 11 on the Moon, dies at 90](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/24/5f941a8742f4.html)
+▪ [1.7M Travelers’ Passport Data Exposed in ‘Cybersecurity Incident’ at One of the Busiest Airports in the World](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/24/72ab64501f3b.html)
+▪ [CrowdStrike-Zscaler Deal Is A ‘Defining Moment’ For Cybersecurity Market: Partners](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/24/2a6c5ff50615.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/23/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/24/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
