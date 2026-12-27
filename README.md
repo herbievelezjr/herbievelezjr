@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--26-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--27-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-26
+### 🏙️ This morning on the Mythara News — 2026-12-27
 
-**Our lead story:** [Connected Living with C Spire: Cybersecurity Awareness Month](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/26/8e12b4cdcdd3.html)
+**Our lead story:** [China’s fourth aircraft carrier, bigger than others and nuclear-powered, nears completion](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/27/e3f73f822b9b.html)
 
 **Also ahead:**
 
-▪ [Canada walked away from a U.S. trade deal. What happens now?](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/26/2dc29b246f46.html)
-▪ ['No nation left behind' says Burnham after meeting first ministers in Glasgow](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/26/c71cefa517ce.html)
-▪ [Germany arrests former intelligence chief over alleged spying](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/26/99ea5804d9eb.html)
-▪ [Americans are secretly cooking during virtual meetings, with one age group leading the way](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/26/b814c8463685.html)
-▪ [Six climate and health actions could save 1.6 million lives and deliver trillions in benefits each year](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/26/6600354f3264.html)
+▪ [Amazon just broke its own record for the largest launch contract in history](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/27/741e3f7c58c6.html)
+▪ [National Science Foundation awards $299,999 to Turtle Mountain College for cybersecurity education](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/27/96fbf3bdd1d5.html)
+▪ [Top investigator in Biden-era election probe wanted to tear key constitutional right away from lawmakers](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/27/87a7bd4e96a8.html)
+▪ [Panmure Liberum forecasts S&P 500 falling to 5,000, warns bull run nearing end](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/27/f27fde207f56.html)
+▪ [‘AI-proof’ font launched by Australian university](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/27/778f020c9f10.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/26/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/27/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
