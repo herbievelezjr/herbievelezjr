@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--29-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--30-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-29
+### 🏙️ This morning on the Mythara News — 2026-12-30
 
-**Our lead story:** [Google releases Gemini 4 Carbon with agent ‘swarm’ feature](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/29/096bbc9cc08b.html)
+**Our lead story:** [Pixel Tag, Google’s $30 Android-ready answer to Apple’s AirTag, is now available](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/08b53db47c71.html)
 
 **Also ahead:**
 
-▪ [Insight Assurance Secures Growth Investment from Marlin Equity Partners to Expand Cybersecurity Audit Services](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/29/cdfdc76a144b.html)
-▪ [New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/29/e25d1a4e3771.html)
-▪ [Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/29/7c8a8d53ad84.html)
-▪ [South Florida hit with over 15 inches of rain](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/29/a9c91e1d0d1b.html)
-▪ [Vote denied for Chip Roy’s amendments on environment and transmission provisions in permitting bill](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/29/3b39272d9dd0.html)
+▪ [EXCLUSIVE: Christian school worker loses job over Bible verse, says she forgives officials who fired her](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/df2ae673ce72.html)
+▪ [Former Knicks Star Amar’e Stoudemire Becomes a Miami Police Officer](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/dec2278ebc51.html)
+▪ [WATCH: Authorities: Fatal alligator attack in Winter Garden, Florida](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/35b43e5969a1.html)
+▪ [Minnesota teen accused of plotting terror attack at Mall of America to remain jailed](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/e50da1365ac8.html)
+▪ [Inside the neighborhood living on the edge of America’s tech frontier](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/8a3134c43662.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/29/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
