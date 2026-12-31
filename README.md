@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--30-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--31-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-30
+### 🏙️ This morning on the Mythara News — 2026-12-31
 
-**Our lead story:** [Pixel Tag, Google’s $30 Android-ready answer to Apple’s AirTag, is now available](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/08b53db47c71.html)
+**Our lead story:** [2 teenagers arrested for alleged plot targeting California high school, police say](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/98261a75e12c.html)
 
 **Also ahead:**
 
-▪ [EXCLUSIVE: Christian school worker loses job over Bible verse, says she forgives officials who fired her](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/df2ae673ce72.html)
-▪ [Former Knicks Star Amar’e Stoudemire Becomes a Miami Police Officer](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/dec2278ebc51.html)
-▪ [WATCH: Authorities: Fatal alligator attack in Winter Garden, Florida](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/35b43e5969a1.html)
-▪ [Minnesota teen accused of plotting terror attack at Mall of America to remain jailed](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/e50da1365ac8.html)
-▪ [Inside the neighborhood living on the edge of America’s tech frontier](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/8a3134c43662.html)
+▪ [Man accused of Central Park rapes makes first New York City court appearance](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/23cc93f6031f.html)
+▪ [Pentagon can’t track millions of F-35 spare parts, watchdog finds](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/3549b91336cc.html)
+▪ [Ex-West Point cadet sued for secretly drugging pregnant girlfriend with abortion pills](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/2d90cd8307aa.html)
+▪ [Raskin on 2028 Presidential Run: 'If My Party Wanted Me to Do That, I Would'](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/6ccdcb2e0668.html)
+▪ [From Data Centers, to Iran War, to Immigration: How the Blue Wave Can Boost Consumer Stocks](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/72834acdd1dc.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/30/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
