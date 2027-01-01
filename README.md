@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2026--12--31-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2027--01--01-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2026-12-31
+### 🏙️ This morning on the Mythara News — 2027-01-01
 
-**Our lead story:** [2 teenagers arrested for alleged plot targeting California high school, police say](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/98261a75e12c.html)
+**Our lead story:** [Jordanian student arrested after 'serious threat' forces German Christmas market to close](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/ee9d11b74610.html)
 
 **Also ahead:**
 
-▪ [Man accused of Central Park rapes makes first New York City court appearance](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/23cc93f6031f.html)
-▪ [Pentagon can’t track millions of F-35 spare parts, watchdog finds](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/3549b91336cc.html)
-▪ [Ex-West Point cadet sued for secretly drugging pregnant girlfriend with abortion pills](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/2d90cd8307aa.html)
-▪ [Raskin on 2028 Presidential Run: 'If My Party Wanted Me to Do That, I Would'](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/6ccdcb2e0668.html)
-▪ [From Data Centers, to Iran War, to Immigration: How the Blue Wave Can Boost Consumer Stocks](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/72834acdd1dc.html)
+▪ [WMA members must call for release of detained Palestinian medics](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/b90028eb719d.html)
+▪ [Mexico-US trade deal ‘very close,’ confirms Sheinbaum: Tuesday’s mañanera recapped](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/1d2fba316d93.html)
+▪ [The stock market is a hollow tree that could be about to snap, warns bond king Gundlach](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/ed41067e97f5.html)
+▪ [Target Cyber Monday deals won’t last: Save up to 50% on kitchen, home and more](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/e64ba1313a20.html)
+▪ [Anutin Says Thailand Secured 18% U.S. Tariff Cap After Handwritten Note to Trump Seeking Exemptions](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/f494c9d9db36.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2026/12/31/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
