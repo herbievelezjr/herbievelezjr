@@ -2,7 +2,7 @@
 
 **Mythara Labs LLC is a Denver, Colorado company building multi-agent AI systems that reason, remember, and show their work. Founded by Herb Velez, an agentic AI developer.**
 
-![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2027--01--01-blue)
+![MNN](https://img.shields.io/badge/MNN-live%20every%20morning-brightgreen) ![edition](https://img.shields.io/badge/morning%20edition-2027--01--02-blue)
 
 ---
 
@@ -18,19 +18,19 @@
 The full stack running in production, every morning: eight reporters read the overnight news and expose the shadow intent behind it — what the coverage claims, what it hides, and what it means for real people. A complete edition is published by 6:20 AM Denver time. Every claim linked to its source. When the reporters disagree, the disagreement is the story.
 
 <!-- MNN-EDITION-START -->
-### 🏙️ This morning on the Mythara News — 2027-01-01
+### 🏙️ This morning on the Mythara News — 2027-01-02
 
-**Our lead story:** [Jordanian student arrested after 'serious threat' forces German Christmas market to close](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/ee9d11b74610.html)
+**Our lead story:** [Man reports card fraud on same day, IndusInd Bank held liable and ordered to pay Rs 69k](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/02/f7fd150277b7.html)
 
 **Also ahead:**
 
-▪ [WMA members must call for release of detained Palestinian medics](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/b90028eb719d.html)
-▪ [Mexico-US trade deal ‘very close,’ confirms Sheinbaum: Tuesday’s mañanera recapped](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/1d2fba316d93.html)
-▪ [The stock market is a hollow tree that could be about to snap, warns bond king Gundlach](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/ed41067e97f5.html)
-▪ [Target Cyber Monday deals won’t last: Save up to 50% on kitchen, home and more](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/e64ba1313a20.html)
-▪ [Anutin Says Thailand Secured 18% U.S. Tariff Cap After Handwritten Note to Trump Seeking Exemptions](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/f494c9d9db36.html)
+▪ [Ninth Circuit hands parents win in fight over California schools’ secret gender-transition policy](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/02/accc130349f6.html)
+▪ [TriHealth hit with cybersecurity breach, patient care and operations unaffected](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/02/41eee03c89af.html)
+▪ [Dozens of signed NHL jerseys stolen from B.C. car dealership, RCMP say](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/02/1411b92eb2d7.html)
+▪ ['I spent so much money on him': What JNU student murder accused told cops](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/02/602f4414c085.html)
+▪ [Hungarian police arrest man after nine-year-old Roma girl shot and killed](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/02/eb5c2686789c.html)
 
-📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/01/morning-edition.html)**
+📺 **[Watch the full broadcast →](https://mytharalabsllc.github.io/Mythara-Blog/2027/01/02/morning-edition.html)**
 <!-- MNN-EDITION-END -->
 
 🔗 [Latest edition](https://herbievelezjr.github.io/Mythara-Blog/) · [RSS feed](https://herbievelezjr.github.io/Mythara-Blog/feed.xml) · [About the network](https://herbievelezjr.github.io/Mythara-Blog/about/)
